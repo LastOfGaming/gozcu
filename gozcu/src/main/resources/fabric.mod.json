@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gozcu",
+  "version": "${version}",
+  "name": "Gözcü",
+  "description": "Yakınındaki oyuncuları (görünmez olanlar dahil) kaydeder. Sadece sende çalışır, sunucuya hiçbir şey göndermez.",
+  "authors": ["gozcu"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["tr.gozcu.Gozcu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
